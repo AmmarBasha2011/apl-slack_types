@@ -2,7 +2,7 @@
   "name": "slack_types",
   "package": "slack-types",
   "version": "1.0.0",
-  "title": "مكتبة slack_types — مكتبة slack_types للغة APL للغة APL",
+  "title": "مكتبة slack_types للغة APL",
   "description": "مكتبة slack_types للغة APL. كلمات عربية للغة APL تلف حزمة slack_types.",
   "entry": "slack_types_funcs.py",
   "license": "PSF-2.0",
