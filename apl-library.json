@@ -1,0 +1,20 @@
+{
+  "name": "slack_types",
+  "package": "slack-types",
+  "version": "1.0.0",
+  "title": "مكتبة slack_types — مكتبة slack_types للغة APL للغة APL",
+  "description": "مكتبة slack_types للغة APL. كلمات عربية للغة APL تلف حزمة slack_types.",
+  "entry": "slack_types_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "slack-types"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "slack_types"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-slack_types"
+}
